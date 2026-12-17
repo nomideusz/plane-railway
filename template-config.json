@@ -50,6 +50,11 @@
           "description": "Railway serves the domain over HTTPS",
           "isOptional": false
         },
+        "NUM_PROXIES": {
+          "defaultValue": "2",
+          "description": "Proxies in front of Plane's API: Railway's edge and Plane's built-in proxy. Rate limits on sign-in and password reset key on the visitor's address only when this is 2",
+          "isOptional": false
+        },
         "ENABLE_SIGNUP": {
           "defaultValue": "0",
           "description": "First boot only: 0 lets only people you invite sign up, 1 lets anyone. Later, change it in /god-mode",
@@ -121,7 +126,7 @@
           "isOptional": false
         },
         "RAILWAY_HEALTHCHECK_TIMEOUT_SEC": {
-          "defaultValue": "600",
+          "defaultValue": "1200",
           "description": "First boot runs the database migrations before the health check can pass",
           "isOptional": false
         },
@@ -143,7 +148,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "rabbitmq:4.4.1-alpine"
+        "image": "rabbitmq:4.4.2-alpine"
       },
       "networking": {
         "serviceDomains": {}
@@ -226,7 +231,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "redis:8.12.0-alpine"
+        "image": "redis:8.12.2-alpine"
       },
       "networking": {
         "serviceDomains": {}
