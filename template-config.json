@@ -51,8 +51,8 @@
           "isOptional": false
         },
         "NUM_PROXIES": {
-          "defaultValue": "2",
-          "description": "Proxies in front of Plane's API: Railway's edge and Plane's built-in proxy. Rate limits on sign-in and password reset key on the visitor's address only when this is 2",
+          "defaultValue": "3",
+          "description": "Addresses Railway's edge and Plane's built-in proxy add to X-Forwarded-For. Rate limits on sign-in and password reset key on the visitor's address only when this is 3",
           "isOptional": false
         },
         "ENABLE_SIGNUP": {
